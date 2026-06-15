@@ -70,19 +70,19 @@ const containerVariants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.2,
+      staggerChildren: 0.08,
+      delayChildren: 0.1,
     },
   },
 };
 
 const cardVariants: Variants = {
-  hidden: { opacity: 0, y: 30, scale: 0.95 },
+  hidden: { opacity: 0, y: 30, scale: 0.96 },
   visible: {
     opacity: 1,
     y: 0,
     scale: 1,
-    transition: { duration: 0.5, ease: [0.25, 0.4, 0.25, 1] },
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
   },
 };
 
@@ -100,7 +100,7 @@ export function FeaturesSection() {
   return (
     <section
       id="features"
-      className="py-16 md:py-20 px-4 md:px-6 relative overflow-hidden"
+      className="py-12 md:py-16 px-4 md:px-6 relative overflow-hidden"
     >
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-gray-50/50 via-white to-gray-50/50" />
@@ -113,8 +113,8 @@ export function FeaturesSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          viewport={{ once: true, margin: "-100px" }}
-          className="text-center mb-16"
+          viewport={{ once: true, margin: "-80px" }}
+          className="text-center mb-9 md:mb-11"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -233,7 +233,7 @@ export function FeaturesSection() {
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
-          className="text-center mt-12"
+          className="text-center mt-10"
         >
           <p className="text-sm text-gray-500 flex items-center justify-center gap-2">
             <span className="w-2 h-2 bg-violet-500 rounded-full animate-pulse" />

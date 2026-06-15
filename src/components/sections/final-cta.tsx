@@ -87,7 +87,7 @@ export function FinalCTASection() {
     <>
       <section
         id="cta-final"
-        className="py-16 md:py-20 px-4 md:px-6 relative overflow-hidden"
+        className="py-12 md:py-16 px-4 md:px-6 relative overflow-hidden"
       >
         {/* Background */}
         <div className="absolute inset-0 bg-gradient-to-b from-violet-50 via-indigo-50/50 to-white" />
@@ -121,7 +121,7 @@ export function FinalCTASection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm font-medium text-violet-700 mb-8"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm font-medium text-violet-700 mb-6"
           >
             <Rocket className="w-4 h-4" />
             Ready to Transform?
@@ -157,7 +157,7 @@ export function FinalCTASection() {
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true, margin: "-100px" }}
-            className="mb-10"
+            className="mb-8"
           >
             <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
               <Button
@@ -178,7 +178,7 @@ export function FinalCTASection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
             viewport={{ once: true }}
-            className="flex flex-wrap gap-6 justify-center mb-12"
+            className="flex flex-wrap gap-6 justify-center mb-8"
           >
             {[
               "Early partner onboarding available",
@@ -205,7 +205,7 @@ export function FinalCTASection() {
             whileInView={{ opacity: 1, scaleX: 1 }}
             transition={{ duration: 0.6, delay: 0.4 }}
             viewport={{ once: true }}
-            className="w-24 h-px bg-gradient-to-r from-transparent via-violet-300 to-transparent mx-auto mb-10"
+            className="w-24 h-px bg-gradient-to-r from-transparent via-violet-300 to-transparent mx-auto mb-8"
           />
 
           {/* Email capture */}
