@@ -58,7 +58,7 @@ export function ProcessSection() {
   return (
     <section
       id="process"
-      className="py-16 md:py-20 px-4 md:px-6 relative overflow-hidden"
+      className="py-12 md:py-16 px-4 md:px-6 relative overflow-hidden"
     >
       {/* Background */}
       <div className="absolute inset-0 mesh-gradient opacity-30" />
@@ -70,8 +70,8 @@ export function ProcessSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          viewport={{ once: true, margin: "-100px" }}
-          className="text-center mb-16"
+          viewport={{ once: true, margin: "-80px" }}
+          className="text-center mb-9 md:mb-11"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -269,7 +269,7 @@ export function ProcessSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
-          className="text-center mt-16"
+          className="text-center mt-10 md:mt-12"
         >
           <div className="inline-flex items-center gap-2 text-sm text-gray-500">
             <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />

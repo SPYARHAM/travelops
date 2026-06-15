@@ -67,7 +67,7 @@ export function HeroSection() {
 
   return (
     <>
-      <section className="relative min-h-[90vh] flex items-center justify-center pt-20 pb-12 px-4 md:px-6 overflow-hidden">
+      <section className="relative min-h-[88vh] flex items-center justify-center pt-24 pb-10 px-4 md:px-6 overflow-hidden">
         {/* Enhanced Background */}
         <div className="absolute inset-0 z-0 mesh-gradient" />
 

@@ -59,19 +59,19 @@ const containerVariants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.2,
+      staggerChildren: 0.08,
+      delayChildren: 0.1,
     },
   },
 };
 
 const cardVariants: Variants = {
-  hidden: { opacity: 0, y: 40, scale: 0.95 },
+  hidden: { opacity: 0, y: 30, scale: 0.96 },
   visible: {
     opacity: 1,
     y: 0,
     scale: 1,
-    transition: { duration: 0.5, type: "spring", stiffness: 100 },
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
   },
 };
 
@@ -82,7 +82,7 @@ export function ProblemSection() {
   return (
     <section
       id="problem"
-      className="py-16 md:py-20 px-4 md:px-6 bg-gradient-to-b from-slate-50 via-white to-slate-50 relative overflow-hidden"
+      className="py-12 md:py-16 px-4 md:px-6 bg-gradient-to-b from-slate-50 via-white to-slate-50 relative overflow-hidden"
     >
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -96,8 +96,8 @@ export function ProblemSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          viewport={{ once: true, margin: "-100px" }}
-          className="text-center mb-12 md:mb-14"
+          viewport={{ once: true, margin: "-80px" }}
+          className="text-center mb-9 md:mb-11"
         >
           <motion.span
             initial={{ opacity: 0, scale: 0.9 }}
@@ -224,9 +224,9 @@ export function ProblemSection() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.5 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
-          className="text-center mt-16"
+          className="text-center mt-10 md:mt-12"
         >
           <p className="text-gray-500 text-sm">
             <span className="inline-block w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse" />
